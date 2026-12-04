@@ -119,15 +119,14 @@ class MpbikExceptionConnectorSpec extends ConnectorBaseSpec {
       result.left.map(_.statusCode) mustBe Left(INTERNAL_SERVER_ERROR)
     }
 
-    List(BAD_REQUEST, FORBIDDEN, INTERNAL_SERVER_ERROR, BAD_GATEWAY, SERVICE_UNAVAILABLE).foreach {
-      httpStatus =>
-        s"return a Left when HIP returns $httpStatus" in {
-          stubHip(httpStatus, "error")
+    List(BAD_REQUEST, FORBIDDEN, INTERNAL_SERVER_ERROR, BAD_GATEWAY, SERVICE_UNAVAILABLE).foreach { httpStatus =>
+      s"return a Left when HIP returns $httpStatus" in {
+        stubHip(httpStatus, "error")
 
-          val result = sut.getMpbikExceptions(nino, taxYear).value.futureValue
-          result mustBe a[Left[UpstreamErrorResponse, _]]
-          result.left.map(_.statusCode) mustBe Left(httpStatus)
-        }
+        val result = sut.getMpbikExceptions(nino, taxYear).value.futureValue
+        result mustBe a[Left[UpstreamErrorResponse, _]]
+        result.left.map(_.statusCode) mustBe Left(httpStatus)
+      }
     }
   }
 }

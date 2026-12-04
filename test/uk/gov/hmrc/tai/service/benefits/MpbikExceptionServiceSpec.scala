@@ -17,7 +17,6 @@
 package uk.gov.hmrc.tai.service.benefits
 
 import cats.data.EitherT
-import cats.instances.future.*
 import org.mockito.ArgumentMatchers.{any, eq as meq}
 import org.mockito.Mockito.{reset, when}
 import play.api.http.Status.BAD_GATEWAY
