@@ -31,7 +31,8 @@ case class TaxCodeRecord(
   dateOfCalculation: LocalDate,
   payrollNumber: Option[String],
   pensionIndicator: Boolean,
-  private val employmentType: String
+  private val employmentType: String,
+  employmentId: Int
 ) extends TaxCodeHistoryConstants {
 
   val isPrimary: Boolean =
