@@ -50,7 +50,8 @@ class TaxFreeAmountComparisonServiceSpec extends BaseSpec with TaxCodeHistoryCon
         "Employer 1",
         Some(payrollNumberPrev),
         pensionIndicator = false,
-        primary = true
+        primary = true,
+        employmentId = 1
       ),
       TaxCodeSummary(
         2,
@@ -61,7 +62,8 @@ class TaxFreeAmountComparisonServiceSpec extends BaseSpec with TaxCodeHistoryCon
         "Employer 2",
         Some(payrollNumberPrev),
         pensionIndicator = false,
-        primary = false
+        primary = false,
+        employmentId = 2
       )
     )
 
@@ -75,7 +77,8 @@ class TaxFreeAmountComparisonServiceSpec extends BaseSpec with TaxCodeHistoryCon
         "Employer 1",
         Some(payrollNumberCurr),
         pensionIndicator = false,
-        primary = true
+        primary = true,
+        employmentId = 1
       ),
       TaxCodeSummary(
         4,
@@ -86,7 +89,8 @@ class TaxFreeAmountComparisonServiceSpec extends BaseSpec with TaxCodeHistoryCon
         "Employer 2",
         Some(payrollNumberCurr),
         pensionIndicator = false,
-        primary = false
+        primary = false,
+        employmentId = 2
       )
     )
 

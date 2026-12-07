@@ -82,7 +82,7 @@ class TaxCodeHistoryConnectorSpec extends ConnectorBaseSpec {
       "payroll number is not returned" in {
         val taxCodeRecord = Seq(
           TaxCodeRecordFactory.createNoPayrollNumberJson(employmentType = Primary),
-          TaxCodeRecordFactory.createNoPayrollNumberJson(employmentType = Secondary)
+          TaxCodeRecordFactory.createNoPayrollNumberJson(employmentType = Secondary, employmentId = 2)
         )
 
         val expectedJsonResponse = TaxCodeHistoryFactory.createTaxCodeHistoryJson(nino, taxCodeRecord)

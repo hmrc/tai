@@ -47,7 +47,8 @@ class TaxCodeChangeSpec extends PlaySpec with TaxCodeHistoryConstants {
     "Employer 1",
     Some(payrollNumberPrev),
     pensionIndicator = false,
-    primary = true
+    primary = true,
+    1
   )
 
   val previousTaxCodeChangeRecordSecondary: TaxCodeSummary = TaxCodeSummary(
@@ -59,7 +60,8 @@ class TaxCodeChangeSpec extends PlaySpec with TaxCodeHistoryConstants {
     "Employer 1",
     Some(payrollNumberPrev),
     pensionIndicator = false,
-    primary = false
+    primary = false,
+    2
   )
 
   val currentTaxCodeChangeRecordPrimary: TaxCodeSummary = TaxCodeSummary(
@@ -71,7 +73,8 @@ class TaxCodeChangeSpec extends PlaySpec with TaxCodeHistoryConstants {
     "Employer 1",
     Some(payrollNumberCurr),
     pensionIndicator = false,
-    primary = true
+    primary = true,
+    1
   )
 
   val currentTaxCodeChangeRecordSecondary: TaxCodeSummary = TaxCodeSummary(
@@ -83,7 +86,8 @@ class TaxCodeChangeSpec extends PlaySpec with TaxCodeHistoryConstants {
     "Employer 2",
     Some(payrollNumberCurr),
     pensionIndicator = false,
-    primary = false
+    primary = false,
+    2
   )
 
   "TaxCodeChange" must {

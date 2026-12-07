@@ -44,7 +44,8 @@ class TaxCodeRecordSpec extends PlaySpec with TaxCodeHistoryConstants with Match
     previousStartDateInPrevYear,
     Some(payrollNumber),
     pensionIndicator = false,
-    Primary
+    Primary,
+    1
   )
 
   val mostRecentTaxCodeRecord: TaxCodeRecord = TaxCodeRecord(
@@ -57,10 +58,11 @@ class TaxCodeRecordSpec extends PlaySpec with TaxCodeHistoryConstants with Match
     mostRecentStartDate,
     Some(payrollNumber),
     pensionIndicator = false,
-    Primary
+    Primary,
+    1
   )
 
-  val recordEmployer2: TaxCodeRecord = mostRecentTaxCodeRecord.copy(employerName = "Employer 2")
+  val recordEmployer2: TaxCodeRecord = mostRecentTaxCodeRecord.copy(employerName = "Employer 2", employmentId = 2)
 
   val recordNoPayrollPrimary: TaxCodeRecord = mostRecentTaxCodeRecord.copy(payrollNumber = None)
   val recordNoPayrollSecondary: TaxCodeRecord = mostRecentTaxCodeRecord.copy(payrollNumber = None)
