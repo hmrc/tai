@@ -73,7 +73,9 @@ class CachingIabdConnectorSpec extends BaseSpec {
 
       val order = Mockito.inOrder(mockRepository, mockUnderlying)
       order.verify(mockRepository).deleteAllFromSession(meq(nino))
-      order.verify(mockUnderlying).updateTaxCodeAmount(meq(nino), meq(taxYear), meq(1), meq(2), meq(27), meq(30000))(any())
+      order
+        .verify(mockUnderlying)
+        .updateTaxCodeAmount(meq(nino), meq(taxYear), meq(1), meq(2), meq(27), meq(30000))(any())
     }
   }
 
@@ -92,7 +94,14 @@ class CachingIabdConnectorSpec extends BaseSpec {
       order.verify(mockRepository).deleteAllFromSession(meq(nino))
       order
         .verify(mockUnderlying)
-        .updateExpensesData(meq(nino), meq(taxYear.year), meq(56), meq(1), meq(expenses), meq(APITypes.NpsIabdSpecificAPI))(
+        .updateExpensesData(
+          meq(nino),
+          meq(taxYear.year),
+          meq(56),
+          meq(1),
+          meq(expenses),
+          meq(APITypes.NpsIabdSpecificAPI)
+        )(
           any()
         )
     }

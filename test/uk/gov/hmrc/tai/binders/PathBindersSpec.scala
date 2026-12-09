@@ -30,7 +30,9 @@ class PathBindersSpec extends PlaySpec {
     }
 
     "return an error for an invalid nino" in {
-      NinoBinder.bind("nino", "not-a-nino") mustBe Left("Cannot parse parameter 'nino' with value 'not-a-nino' as 'Nino'")
+      NinoBinder.bind("nino", "not-a-nino") mustBe Left(
+        "Cannot parse parameter 'nino' with value 'not-a-nino' as 'Nino'"
+      )
     }
 
     "unbind a nino to its value" in {
