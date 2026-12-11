@@ -30,7 +30,8 @@ case class TaxCodeSummary(
   employerName: String,
   payrollNumber: Option[String],
   pensionIndicator: Boolean,
-  primary: Boolean
+  primary: Boolean,
+  employmentId: Int
 )
 
 object TaxCodeSummary {
@@ -56,7 +57,8 @@ object TaxCodeSummary {
       taxCodeRecord.employerName,
       taxCodeRecord.payrollNumber,
       taxCodeRecord.pensionIndicator,
-      taxCodeRecord.isPrimary
+      taxCodeRecord.isPrimary,
+      employmentId = taxCodeRecord.employmentId
     )
   }
 

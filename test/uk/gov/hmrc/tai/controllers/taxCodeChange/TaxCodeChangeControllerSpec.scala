@@ -85,7 +85,8 @@ class TaxCodeChangeControllerSpec extends BaseSpec with TaxCodeHistoryConstants 
         "Employer 1",
         Some("12345"),
         pensionIndicator = false,
-        primary = true
+        primary = true,
+        1
       )
       val previousRecord = api.TaxCodeSummary(
         2,
@@ -96,7 +97,8 @@ class TaxCodeChangeControllerSpec extends BaseSpec with TaxCodeHistoryConstants 
         "Employer 2",
         Some("67890"),
         pensionIndicator = false,
-        primary = true
+        primary = true,
+        2
       )
       when(taxCodeService.taxCodeChange(meq(testNino))(any()))
         .thenReturn(Future.successful(TaxCodeChange(Seq(currentRecord), Seq(previousRecord))))
@@ -113,7 +115,8 @@ class TaxCodeChangeControllerSpec extends BaseSpec with TaxCodeHistoryConstants 
               "employerName"     -> "Employer 1",
               "payrollNumber"    -> "12345",
               "pensionIndicator" -> false,
-              "primary"          -> true
+              "primary"          -> true,
+              "employmentId"     -> 1
             )
           ),
           "previous" -> Json.arr(
@@ -126,7 +129,8 @@ class TaxCodeChangeControllerSpec extends BaseSpec with TaxCodeHistoryConstants 
               "employerName"     -> "Employer 2",
               "payrollNumber"    -> "67890",
               "pensionIndicator" -> false,
-              "primary"          -> true
+              "primary"          -> true,
+              "employmentId"     -> 2
             )
           )
         ),
@@ -304,7 +308,8 @@ class TaxCodeChangeControllerSpec extends BaseSpec with TaxCodeHistoryConstants 
                   "Employer 1",
                   Some("1234"),
                   pensionIndicator = false,
-                  primary = true
+                  primary = true,
+                  1
                 )
               )
             )
@@ -323,7 +328,8 @@ class TaxCodeChangeControllerSpec extends BaseSpec with TaxCodeHistoryConstants 
               "employerName"     -> "Employer 1",
               "payrollNumber"    -> "1234",
               "pensionIndicator" -> false,
-              "primary"          -> true
+              "primary"          -> true,
+              "employmentId"     -> 1
             )
           ),
           "links" -> Json.arr()

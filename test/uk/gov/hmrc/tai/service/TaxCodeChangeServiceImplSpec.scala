@@ -550,7 +550,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberPrev),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val expectedCurrentTaxCodeChange = TaxCodeSummary(
           1,
@@ -561,7 +562,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberCurr),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
 
         val previousTaxCodeRecord = TaxCodeRecordFactory.createPrimaryEmployment(
@@ -604,7 +606,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberPrev),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val expectedCurrentTaxCodeChange = TaxCodeSummary(
           1,
@@ -615,7 +618,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberCurr),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
 
         val previousTaxCodeRecord = TaxCodeRecordFactory
@@ -659,7 +663,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberPrev),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val expectedCurrentTaxCodeChange = TaxCodeSummary(
           1,
@@ -670,7 +675,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberCurr),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
 
         val previousTaxCodeRecord = TaxCodeRecordFactory
@@ -719,7 +725,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberPrev),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val expectedPreviousTaxCodeChange2 = TaxCodeSummary(
           1,
@@ -730,7 +737,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 2",
           Some(payrollNumberPrev),
           pensionIndicator = false,
-          primary = false
+          primary = false,
+          2
         )
         val expectedCurrentTaxCodeChange1 = TaxCodeSummary(
           1,
@@ -741,7 +749,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberCurr),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val expectedCurrentTaxCodeChange2 = TaxCodeSummary(
           1,
@@ -752,7 +761,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 2",
           Some(payrollNumberCurr),
           pensionIndicator = false,
-          primary = false
+          primary = false,
+          2
         )
 
         val previousTaxCodeRecord1 = TaxCodeRecordFactory.createPrimaryEmployment(
@@ -814,7 +824,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberPrev),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val expectedCurrentTaxCodeChange1 = TaxCodeSummary(
           1,
@@ -825,7 +836,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberCurr),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val expectedCurrentTaxCodeChange2 = TaxCodeSummary(
           1,
@@ -836,7 +848,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 2",
           Some(payrollNumberCurr),
           pensionIndicator = false,
-          primary = false
+          primary = false,
+          2
         )
 
         val previousTaxCodeRecord1 = TaxCodeRecordFactory.createPrimaryEmployment(
@@ -891,7 +904,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberPrev),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val expectedPreviousTaxCodeChange2 = TaxCodeSummary(
           1,
@@ -902,7 +916,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 2",
           Some(payrollNumberPrev),
           pensionIndicator = false,
-          primary = false
+          primary = false,
+          2
         )
         val expectedCurrentTaxCodeChange1 = TaxCodeSummary(
           1,
@@ -913,7 +928,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberCurr),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
 
         val previousTaxCodeRecord1 = TaxCodeRecordFactory.createPrimaryEmployment(
@@ -967,7 +983,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberPrev),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val expectedPreviousTaxCodeChange2 = TaxCodeSummary(
           1,
@@ -978,7 +995,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 2",
           Some(payrollNumberPrev),
           pensionIndicator = false,
-          primary = false
+          primary = false,
+          2
         )
         val expectedCurrentTaxCodeChange1 = TaxCodeSummary(
           1,
@@ -989,7 +1007,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberCurr),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val expectedCurrentTaxCodeChange2 = TaxCodeSummary(
           1,
@@ -1000,7 +1019,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 2",
           Some(payrollNumberCurr),
           pensionIndicator = false,
-          primary = false
+          primary = false,
+          2
         )
 
         val previousTaxCodeRecord1 = TaxCodeRecordFactory.createPrimaryEmployment(
@@ -1061,7 +1081,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberPrev),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val expectedCurrentTaxCodeChange1 = TaxCodeSummary(
           1,
@@ -1072,7 +1093,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberCurr),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val expectedCurrentTaxCodeChange2 = TaxCodeSummary(
           1,
@@ -1083,7 +1105,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 2",
           Some(payrollNumberCurr),
           pensionIndicator = false,
-          primary = false
+          primary = false,
+          2
         )
 
         val previousTaxCodeRecord1 = TaxCodeRecordFactory.createPrimaryEmployment(
@@ -1138,7 +1161,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberPrev),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val expectedPreviousTaxCodeChange2 = TaxCodeSummary(
           1,
@@ -1149,7 +1173,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 2",
           Some(payrollNumberPrev),
           pensionIndicator = false,
-          primary = false
+          primary = false,
+          2
         )
         val expectedCurrentTaxCodeChange1 = TaxCodeSummary(
           1,
@@ -1160,7 +1185,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some(payrollNumberCurr),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
 
         val previousTaxCodeRecord1 = TaxCodeRecordFactory.createPrimaryEmployment(
@@ -1219,7 +1245,8 @@ class TaxCodeChangeServiceImplSpec
           taxCodeRecord.employerName,
           taxCodeRecord.payrollNumber,
           taxCodeRecord.pensionIndicator,
-          taxCodeRecord.isPrimary
+          taxCodeRecord.isPrimary,
+          taxCodeRecord.employmentId
         )
 
         val expectedResult = TaxCodeChange(Seq(taxCodeChangeRecord), Seq.empty[TaxCodeSummary])
@@ -1247,7 +1274,8 @@ class TaxCodeChangeServiceImplSpec
           taxCodeRecord.employerName,
           taxCodeRecord.payrollNumber,
           taxCodeRecord.pensionIndicator,
-          taxCodeRecord.isPrimary
+          taxCodeRecord.isPrimary,
+          taxCodeRecord.employmentId
         )
 
         val expectedResult = TaxCodeChange(Seq(taxCodeChangeRecord), Seq.empty[TaxCodeSummary])
@@ -1871,7 +1899,8 @@ class TaxCodeChangeServiceImplSpec
             dateOfCalculation,
             Some("123"),
             pensionIndicator = false,
-            Primary
+            Primary,
+            1
           )
         )
         val taxCodeHistory = TaxCodeHistory(nino.toString(), taxCodeRecords)
@@ -1893,7 +1922,8 @@ class TaxCodeChangeServiceImplSpec
             "Employer 1",
             Some("123"),
             pensionIndicator = false,
-            primary = true
+            primary = true,
+            1
           )
         )
 
@@ -1914,7 +1944,8 @@ class TaxCodeChangeServiceImplSpec
             dateOfCalculation,
             Some("123"),
             pensionIndicator = false,
-            Primary
+            Primary,
+            1
           )
         )
         val taxCodeHistory = TaxCodeHistory(nino.toString(), taxCodeRecords)
@@ -1936,7 +1967,8 @@ class TaxCodeChangeServiceImplSpec
             "Employer 1",
             Some("123"),
             pensionIndicator = false,
-            primary = true
+            primary = true,
+            1
           )
         )
 
@@ -1960,7 +1992,8 @@ class TaxCodeChangeServiceImplSpec
             dateOfCalculation,
             Some("123"),
             pensionIndicator = false,
-            Primary
+            Primary,
+            1
           )
         val taxCodeRecordWithEndDate1 = TaxCodeSummary(
           1,
@@ -1971,7 +2004,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some("123"),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
 
         val taxCodeRecordList = Seq(taxCodeRecord1)
@@ -2002,7 +2036,8 @@ class TaxCodeChangeServiceImplSpec
             dateOfCalculation,
             Some("123"),
             pensionIndicator = false,
-            Primary
+            Primary,
+            1
           )
         val taxCodeRecord2 =
           TaxCodeRecord(
@@ -2015,7 +2050,8 @@ class TaxCodeChangeServiceImplSpec
             dateOfCalculation,
             Some("321"),
             pensionIndicator = false,
-            Secondary
+            Secondary,
+            1
           )
 
         val taxCodeRecordWithEndDate1 = TaxCodeSummary(
@@ -2027,7 +2063,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some("123"),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val taxCodeRecordWithEndDate2 = TaxCodeSummary(
           2,
@@ -2038,7 +2075,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some("321"),
           pensionIndicator = false,
-          primary = false
+          primary = false,
+          1
         )
 
         val taxCodeRecordList = Seq(taxCodeRecord1, taxCodeRecord2)
@@ -2072,7 +2110,8 @@ class TaxCodeChangeServiceImplSpec
             dateOfCalculation,
             Some("123"),
             pensionIndicator = false,
-            Primary
+            Primary,
+            1
           )
         val taxCodeRecord2 =
           TaxCodeRecord(
@@ -2085,7 +2124,8 @@ class TaxCodeChangeServiceImplSpec
             date,
             Some("321"),
             pensionIndicator = false,
-            Secondary
+            Secondary,
+            1
           )
 
         val taxCodeRecordWithEndDate1 = TaxCodeSummary(
@@ -2097,7 +2137,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some("123"),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
 
         val taxCodeRecordList = Seq(taxCodeRecord1, taxCodeRecord2)
@@ -2128,7 +2169,8 @@ class TaxCodeChangeServiceImplSpec
           dateOfCalculation.minusMonths(2),
           Some("123"),
           pensionIndicator = false,
-          Primary
+          Primary,
+          1
         )
         val taxCodeRecord2 = TaxCodeRecord(
           TaxYear(),
@@ -2140,7 +2182,8 @@ class TaxCodeChangeServiceImplSpec
           dateOfCalculation.minusMonths(3),
           Some("321"),
           pensionIndicator = false,
-          Secondary
+          Secondary,
+          1
         )
         val taxCodeRecord3 = TaxCodeRecord(
           TaxYear(),
@@ -2152,7 +2195,8 @@ class TaxCodeChangeServiceImplSpec
           dateOfCalculation.minusMonths(5),
           Some("321"),
           pensionIndicator = false,
-          Secondary
+          Secondary,
+          2
         )
         val taxCodeRecord4 = TaxCodeRecord(
           TaxYear(),
@@ -2164,7 +2208,8 @@ class TaxCodeChangeServiceImplSpec
           dateOfCalculation.minusMonths(5),
           Some("321"),
           pensionIndicator = false,
-          Secondary
+          Secondary,
+          2
         )
         val taxCodeRecord5 = TaxCodeRecord(
           TaxYear(),
@@ -2176,7 +2221,8 @@ class TaxCodeChangeServiceImplSpec
           dateOfCalculation.minusMonths(5),
           Some("321"),
           pensionIndicator = false,
-          Secondary
+          Secondary,
+          3
         )
         val taxCodeRecord6 = TaxCodeRecord(
           TaxYear(),
@@ -2188,7 +2234,8 @@ class TaxCodeChangeServiceImplSpec
           dateOfCalculation.minusDays(4),
           Some("321"),
           pensionIndicator = false,
-          Secondary
+          Secondary,
+          3
         )
 
         val taxCodeRecordWithEndDate1 = TaxCodeSummary(
@@ -2200,7 +2247,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 1",
           Some("123"),
           pensionIndicator = false,
-          primary = true
+          primary = true,
+          1
         )
         val taxCodeRecordWithEndDate3 = TaxCodeSummary(
           3,
@@ -2211,7 +2259,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 2",
           Some("321"),
           pensionIndicator = false,
-          primary = false
+          primary = false,
+          2
         )
         val taxCodeRecordWithEndDate4 = TaxCodeSummary(
           4,
@@ -2222,7 +2271,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 2",
           Some("321"),
           pensionIndicator = false,
-          primary = false
+          primary = false,
+          2
         )
         val taxCodeRecordWithEndDate6 = TaxCodeSummary(
           6,
@@ -2233,7 +2283,8 @@ class TaxCodeChangeServiceImplSpec
           "Employer 3",
           Some("321"),
           pensionIndicator = false,
-          primary = false
+          primary = false,
+          3
         )
 
         val taxCodeRecordList =

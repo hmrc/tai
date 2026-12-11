@@ -32,7 +32,8 @@ object TaxCodeRecordFactory extends TaxCodeHistoryConstants {
     basisOfOperation: String = Cumulative,
     employerName: String = "Employer 1",
     dateOfCalculation: LocalDate = LocalDate.now,
-    payrollNumber: Option[String] = Some("123")
+    payrollNumber: Option[String] = Some("123"),
+    employmentId: Int = 1
   ): TaxCodeRecord =
     createEmployment(
       taxYear,
@@ -43,7 +44,8 @@ object TaxCodeRecordFactory extends TaxCodeHistoryConstants {
       operatedTaxCode = true,
       dateOfCalculation,
       payrollNumber,
-      Primary
+      Primary,
+      employmentId
     )
 
   def createPrimaryEmploymentJson(
@@ -53,7 +55,8 @@ object TaxCodeRecordFactory extends TaxCodeHistoryConstants {
     basisOfOperation: String = Cumulative,
     employerName: String = "Employer 1",
     dateOfCalculation: LocalDate = LocalDate.now,
-    payrollNumber: String = "123"
+    payrollNumber: String = "123",
+    employmentId: Int = 1
   ): JsObject =
     Json.obj(
       "taxYear"           -> taxYear.year,
@@ -65,7 +68,8 @@ object TaxCodeRecordFactory extends TaxCodeHistoryConstants {
       "dateOfCalculation" -> dateOfCalculation.toString,
       "payrollNumber"     -> payrollNumber,
       "pensionIndicator"  -> false,
-      "employmentType"    -> Primary
+      "employmentType"    -> Primary,
+      "employmentId"      -> employmentId
     )
 
   private def createEmployment(
@@ -77,7 +81,8 @@ object TaxCodeRecordFactory extends TaxCodeHistoryConstants {
     operatedTaxCode: Boolean,
     dateOfCalculation: LocalDate,
     payrollNumber: Option[String],
-    employmentType: String
+    employmentType: String,
+    employmentId: Int = 1
   ): TaxCodeRecord =
     TaxCodeRecord(
       taxYear,
@@ -89,6 +94,7 @@ object TaxCodeRecordFactory extends TaxCodeHistoryConstants {
       dateOfCalculation,
       payrollNumber,
       pensionIndicator = false,
-      employmentType
+      employmentType,
+      employmentId
     )
 }
