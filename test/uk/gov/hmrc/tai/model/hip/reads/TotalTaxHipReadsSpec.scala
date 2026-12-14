@@ -140,6 +140,63 @@ class TotalTaxHipReadsSpec extends PlaySpec {
       }
     }
 
+    "return property income as its own income category" when {
+      "propertyIncome is present in totalLiabilityDetails" in {
+        val payload = readFile("tc10.json")
+        payload.as[Seq[IncomeCategory]](incomeCategorySeqReads) mustBe
+          Seq(
+            IncomeCategory(
+              NonSavingsIncomeCategory,
+              5486,
+              27430,
+              40000,
+              Seq(
+                TaxBand(
+                  bandType = "B",
+                  code = "BR",
+                  income = 27430,
+                  tax = 5486,
+                  lowerBand = Some(0),
+                  upperBand = Some(37700),
+                  rate = 20
+                )
+              )
+            ),
+            IncomeCategory(
+              PropertyIncomeCategory,
+              4434.80,
+              15000,
+              15000,
+              Seq(
+                TaxBand(
+                  bandType = "B",
+                  code = "BR",
+                  income = 10270,
+                  tax = 2259.40,
+                  lowerBand = Some(0),
+                  upperBand = Some(37700),
+                  rate = 22
+                ),
+                TaxBand(
+                  bandType = "D0",
+                  code = "D0",
+                  income = 4730,
+                  tax = 1986.60,
+                  lowerBand = Some(37700),
+                  upperBand = Some(125140),
+                  rate = 42
+                )
+              )
+            )
+          )
+      }
+
+      "propertyIncome is null" in {
+        val json = Json.obj("totalLiabilityDetails" -> Json.obj("propertyIncome" -> JsNull))
+        json.as[Seq[IncomeCategory]](incomeCategorySeqReads) mustBe empty
+      }
+    }
+
     "throw a JsResult exception" when {
       "there is no tax code present in a tax band" in {
         val payload = readFile("tc05.json")
@@ -181,6 +238,11 @@ class TotalTaxHipReadsSpec extends PlaySpec {
         "ignore untaxed interest income categories" in {
           val payload = readFile("tc08.json")
           payload.as[BigDecimal](taxFreeAllowanceReads) mustBe 200
+        }
+
+        "property income has allowance relief deduct" in {
+          val payload = readFile("tc11.json")
+          payload.as[BigDecimal](taxFreeAllowanceReads) mustBe 12570
         }
 
         "all income categories are present" in {

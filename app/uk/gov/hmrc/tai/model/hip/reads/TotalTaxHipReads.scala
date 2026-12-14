@@ -66,12 +66,21 @@ object TotalTaxHipReads extends Logging {
 
   val incomeCategorySeqReads: Reads[Seq[IncomeCategory]] = Reads { json =>
     val categories =
-      Seq("nonSavings", "untaxedInterest", "bankInterest", "ukDividends", "foreignInterest", "foreignDividends")
+      Seq(
+        "nonSavings",
+        "propertyIncome",
+        "untaxedInterest",
+        "bankInterest",
+        "ukDividends",
+        "foreignInterest",
+        "foreignDividends"
+      )
     JsSuccess(extractIncomeCategories(json, categories))
   }
 
   val taxFreeAllowanceReads: Reads[BigDecimal] = Reads { json =>
-    val categories = Seq("nonSavings", "bankInterest", "ukDividends", "foreignInterest", "foreignDividends")
+    val categories =
+      Seq("nonSavings", "propertyIncome", "bankInterest", "ukDividends", "foreignInterest", "foreignDividends")
     val totalAllowance = categories.map { category =>
       (json \ "totalLiabilityDetails" \ category \ "allowanceReliefDeductionsDetails" \ "amount")
         .asOpt[BigDecimal]
@@ -107,6 +116,7 @@ object TotalTaxHipReads extends Logging {
   private def categoryTypeFactory(category: String): IncomeCategoryType =
     category match {
       case "nonSavings"       => NonSavingsIncomeCategory
+      case "propertyIncome"   => PropertyIncomeCategory
       case "untaxedInterest"  => UntaxedInterestIncomeCategory
       case "bankInterest"     => BankInterestIncomeCategory
       case "ukDividends"      => UkDividendsIncomeCategory
