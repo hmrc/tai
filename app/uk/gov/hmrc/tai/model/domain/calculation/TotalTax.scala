@@ -36,6 +36,7 @@ object TaxBand extends Logging {
 
 sealed trait IncomeCategoryType
 case object NonSavingsIncomeCategory extends IncomeCategoryType
+case object PropertyIncomeCategory extends IncomeCategoryType
 case object UntaxedInterestIncomeCategory extends IncomeCategoryType
 case object BankInterestIncomeCategory extends IncomeCategoryType
 case object UkDividendsIncomeCategory extends IncomeCategoryType
