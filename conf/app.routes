@@ -26,6 +26,10 @@ GET           /:nino/tax-account/:year/benefits                                 
 GET           /:nino/tax-account/tax-components/benefits/company-cars                                                 @uk.gov.hmrc.tai.controllers.benefits.CompanyCarBenefitController.companyCarBenefits(nino: Nino)
 POST          /:nino/tax-account/tax-component/employments/:employmentId/benefits/ended-benefit                       @uk.gov.hmrc.tai.controllers.benefits.BenefitsController.removeCompanyBenefits(nino: Nino, employmentId: Int)
 
+# MPBiK exception indicator
+GET           /:nino/tax-account/:year/employments/:employmentId/mpbik-exception                                      @uk.gov.hmrc.tai.controllers.benefits.MpbikExceptionController.mpbikExceptionStatus(nino: Nino, year: uk.gov.hmrc.tai.model.tai.TaxYear, employmentId: Int)
+GET           /:nino/tax-account/:year/mpbik-exceptions                                                               @uk.gov.hmrc.tai.controllers.benefits.MpbikExceptionController.mpbikExceptions(nino: Nino, year: uk.gov.hmrc.tai.model.tai.TaxYear)
+
 # Incomes
 GET           /:nino/tax-account/:year/income/tax-code-incomes                                                        @uk.gov.hmrc.tai.controllers.income.IncomeController.taxCodeIncomesForYear(nino: Nino, year: uk.gov.hmrc.tai.model.tai.TaxYear)
 GET           /:nino/tax-account/:year/income                                                                         @uk.gov.hmrc.tai.controllers.income.IncomeController.income(nino: Nino, year: uk.gov.hmrc.tai.model.tai.TaxYear)
