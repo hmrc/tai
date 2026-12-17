@@ -34,6 +34,7 @@ ThisBuild / scalacOptions ++= Seq(
 )
 
 ThisBuild / excludeDependencies += ExclusionRule("com.rabbitmq", "amqp-client")
+ThisBuild / excludeDependencies += ExclusionRule("io.jsonwebtoken", "jjwt-impl")
 
 lazy val microservice = Project(appName, file("."))
   .enablePlugins(play.sbt.PlayScala, SbtDistributablesPlugin)
