@@ -1,0 +1,69 @@
+{
+  "nationalInsuranceNumber": "AA000003",
+  "taxYear": 2027,
+  "totalLiabilityDetails": {
+    "nonSavings": {
+      "totalIncomeDetails": {
+        "amount": 40000,
+        "type": "",
+        "summaryIABDDetailsList": []
+      },
+      "totalTax": 5486,
+      "totalTaxableIncome": 27430,
+      "taxBandDetails": [
+        {
+          "bandType": "B",
+          "taxCode": "BR",
+          "income": 27430,
+          "tax": 5486,
+          "lowerBand": 0,
+          "upperBand": 37700,
+          "rate": 20
+        }
+      ]
+    },
+    "propertyIncome": {
+      "totalIncomeDetails": {
+        "amount": 15000,
+        "type": "",
+        "summaryIABDDetailsList": []
+      },
+      "allowanceReliefDeductionsDetails": {
+        "amount": 0,
+        "type": "",
+        "summaryIABDDetailsList": []
+      },
+      "totalTax": 4434.80,
+      "totalTaxableIncome": 15000,
+      "taxBandDetails": [
+        {
+          "bandType": "B",
+          "taxCode": "BR",
+          "income": 10270,
+          "tax": 2259.40,
+          "lowerBand": 0,
+          "upperBand": 37700,
+          "rate": 22
+        },
+        {
+          "bandType": "D0",
+          "taxCode": "D0",
+          "income": 4730,
+          "tax": 1986.60,
+          "lowerBand": 37700,
+          "upperBand": 125140,
+          "rate": 42
+        },
+        {
+          "bandType": "D1",
+          "taxCode": "D1",
+          "income": 0,
+          "tax": 0,
+          "lowerBand": 125140,
+          "upperBand": 0,
+          "rate": 47
+        }
+      ]
+    }
+  }
+}
